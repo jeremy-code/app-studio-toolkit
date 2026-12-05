@@ -38,11 +38,10 @@ module.exports = {
                         ],
                         Name: [
                           {
-                            image: "",
-                            startOffset: null,
-                            endOffset: null,
+                            image: "é",
+                            startOffset: 7,
+                            endOffset: 7,
                             tokenType: "Name",
-                            isInsertedInRecovery: true,
                           },
                         ],
                         SLASH_CLOSE: [
@@ -69,11 +68,10 @@ module.exports = {
                         ],
                         Name: [
                           {
-                            image: "",
-                            startOffset: null,
-                            endOffset: null,
+                            image: "é‿",
+                            startOffset: 12,
+                            endOffset: 13,
                             tokenType: "Name",
-                            isInsertedInRecovery: true,
                           },
                         ],
                         SLASH_CLOSE: [
