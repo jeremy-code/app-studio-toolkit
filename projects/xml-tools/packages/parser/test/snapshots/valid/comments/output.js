@@ -76,6 +76,21 @@ module.exports = {
         {
           name: "misc",
           children: {
+            Comment: [
+              {
+                // eslint-disable-next-line no-irregular-whitespace
+                image: `<!--\nMisc\nComment #3\n-->`,
+                startOffset: 106,
+                endOffset: 129,
+                tokenType: "Comment",
+              },
+            ],
+          },
+          location: { startOffset: 106, endOffset: 129 },
+        },
+        {
+          name: "misc",
+          children: {
             SEA_WS: [
               {
                 image: "\n",

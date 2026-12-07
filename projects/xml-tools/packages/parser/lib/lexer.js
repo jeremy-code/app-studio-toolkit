@@ -45,14 +45,14 @@ FRAGMENT("Name", makePattern`${f.NameStartChar}(${f.NameChar})*`);
 
 const Comment = createToken({
   name: "Comment",
-  pattern: /<!--(.|\r?\n)*?-->/,
+  pattern: /<!--[\s\S]*?-->/,
   // A Comment may span multiple lines.
   line_breaks: true,
 });
 
 const CData = createToken({
   name: "CData",
-  pattern: /<!\[CDATA\[(.|\r?\n)*?]]>/,
+  pattern: /<!\[CDATA\[[\s\S]*?]]>/,
   line_breaks: true,
 });
 
@@ -64,7 +64,7 @@ const DocType = createToken({
 
 const IgnoredDTD = createToken({
   name: "DTD",
-  pattern: /<!.*?>/,
+  pattern: /<![\s\S]*?>/,
   group: Lexer.SKIPPED,
 });
 
@@ -103,7 +103,7 @@ const INVALID_SLASH_OPEN = createToken({
 
 const PROCESSING_INSTRUCTION = createToken({
   name: "PROCESSING_INSTRUCTION",
-  pattern: makePattern`<\\?${f.Name}.*\\?>`,
+  pattern: makePattern`<\\?${f.Name}[\\s\\S]*?\\?>`,
 });
 
 const OPEN = createToken({ name: "OPEN", pattern: /</, push_mode: "INSIDE" });
