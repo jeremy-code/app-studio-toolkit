@@ -73,6 +73,20 @@ module.exports = {
           },
           location: { startOffset: 105, endOffset: 105 },
         },
+        {
+          name: "misc",
+          children: {
+            SEA_WS: [
+              {
+                image: "\n",
+                startOffset: 130,
+                endOffset: 130,
+                tokenType: "SEA_WS",
+              },
+            ],
+          },
+          location: { startOffset: 130, endOffset: 130 },
+        },
       ],
       element: [
         {
@@ -266,6 +280,6 @@ module.exports = {
         },
       ],
     },
-    location: { startOffset: 0, endOffset: 105 },
+    location: { startOffset: 0, endOffset: 130 },
   },
 };
